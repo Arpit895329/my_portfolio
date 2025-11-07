@@ -1,0 +1,23 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    @apply scroll-smooth;
+  }
+  body {
+    @apply bg-primary-light text-text-light dark:bg-primary-dark dark:text-text-dark transition-colors duration-300;
+  }
+  section {
+    @apply w-full px-6 py-20 md:py-28;
+  }
+  h2 {
+    @apply text-3xl md:text-4xl font-bold mb-12 text-center;
+  }
+  h3 {
+    @apply text-2xl font-semibold mb-4;
+  }
+}
